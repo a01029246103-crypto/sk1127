@@ -1,0 +1,6 @@
+{
+  "name": "내일찾기 — 시니어 일자리 MBTI 성향 테스트",
+  "description": "나의 일하는 성향과 강점을 MBTI로 분석해 공익활동형, 사회서비스형, 시장형 등 꼭 맞는 시니어 일자리를 추천하는 맞춤형 커리어 진단 서비스입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
